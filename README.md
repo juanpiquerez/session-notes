@@ -16,12 +16,3 @@ This is a simple note-taking application for therapists.
    ```bash
    npm run dev
    ```
-
-## Supabase Project URL
-
-[TODO: Add your Supabase project URL here]
-
-## Assumptions
-
-- The user is already logged in.
-- The application uses mock data for now. The Supabase integration will be added later.
